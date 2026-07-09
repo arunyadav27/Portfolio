@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arun Kumar Yadav | AI & Full Stack Developer</title>
+  <meta name="description" content="Arun Kumar Yadav — AI & GenAI Enthusiast, Full Stack Developer, Python Programmer. B.Tech CSE at SMS Lucknow. Explore my projects and skills." />
+  <meta name="keywords" content="Arun Kumar Yadav, Portfolio, Full Stack Developer, AI, GenAI, Python, Machine Learning, Flutter, AKTU" />
+  <meta name="author" content="Arun Kumar Yadav" />
+
+  <!-- OG Tags -->
+  <meta property="og:title" content="Arun Kumar Yadav | AI & Full Stack Developer" />
+  <meta property="og:description" content="Arun Kumar Yadav — AI & GenAI Enthusiast, Full Stack Developer, Python Programmer." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient Orbs -->
+  <div class="orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+
+
+  <!-- Theme Toggle -->
+  <button id="theme-btn" aria-label="Toggle theme" title="Toggle dark/light mode">🌙</button>
+
+  <!-- Back to Top -->
+  <button id="btt" aria-label="Back to top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ══════════════════ NAVIGATION ══════════════════ -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      Arun Kumar<span>Yadav</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <a href="#" class="nav-badge" id="resumeNavBtn" download>
+          ↓ Resume
+        </a>
+      </li>
+    </ul>
+
+    <button id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══════════════════ HERO ══════════════════ -->
+  <section id="hero">
+    <div class="hero-bg-text" aria-hidden="true">ARUN</div>
+
+    <div class="hero-chip">
+      <i class="fas fa-circle-dot"></i> Available for opportunities
+    </div>
+
+    <h1 class="hero-name">
+      Arun Kumar<br /><em>Yadav</em>
+    </h1>
+
+    <p class="hero-sub">
+      B.Tech CSE student at SMS Lucknow &bull; Building at the intersection of
+      <strong>AI, GenAI</strong> and <strong>Full Stack Development</strong>.
+      Turning ideas into intelligent, scalable products with clean code.
+    </p>
+
+    <div class="hero-typing-wrap">
+      <span class="hero-typing-label">Currently exploring →</span>
+      <span class="hero-type-text" id="heroTypeText"></span>
+      <span class="hero-type-cursor" aria-hidden="true">_</span>
+    </div>
+
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary" id="viewWorkBtn">
+        <i class="fas fa-eye"></i> View My Work
+      </a>
+      <a href="#contact" class="btn-ghost" id="sayHiBtn">Say Hello →</a>
+    </div>
+
+    <div class="hero-socials">
+      <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub" id="heroGithub"><i class="fab fa-github"></i></a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn" id="heroLinkedin"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" id="heroInstagram"><i class="fab fa-instagram"></i></a>
+      <a href="mailto:arun.yadav@example.com" aria-label="Email" title="Email" id="heroEmail"><i class="fas fa-envelope"></i></a>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="sline"></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════ ABOUT ══════════════════ -->
+  <section id="about">
+    <p class="stag"><i class="fas fa-user"></i> About Me</p>
+    <h2 class="sh">Who I <em>Am</em></h2>
+
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="avatar-box">
+          <img src="arunpic.png" alt="Arun Kumar Yadav" />
+          <div class="avatar-badge">
+            <span class="badge-dot"></span> Open to work
+          </div>
+        </div>
+        <p class="about-handle">arunyadav</p>
+
+        <div class="about-mini-stats">
+          <div class="mini-stat">
+            <span class="ms-num" data-target="10">0</span><span>+</span>
+            <p>Projects</p>
+          </div>
+          <div class="mini-stat">
+            <span class="ms-num" data-target="5">0</span><span>+</span>
+            <p>Certs</p>
+          </div>
+          <div class="mini-stat">
+            <span class="ms-num" data-target="3">0</span><span>+</span>
+            <p>Years Coding</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <p class="about-bio">
+          I'm a Computer Science & Engineering student at the
+          <strong>School of Management Sciences, Lucknow</strong> (AKTU),
+          passionate about building systems that are intelligent, fast, and
+          beautifully designed.
+        </p>
+        <p class="about-obj">
+          My focus lies at the crossroads of Generative AI, Machine Learning,
+          and Full Stack web development. I love turning complex problems into
+          elegant, user-centric solutions — from training ML models to shipping
+          polished web apps and mobile experiences.
+        </p>
+
+        <div class="about-tags">
+          <span>🤖 GenAI</span>
+          <span>🧠 ML / Deep Learning</span>
+          <span>🌐 Full Stack Dev</span>
+          <span>🐍 Python</span>
+          <span>📱 Flutter</span>
+          <span>☕ Java</span>
+          <span>🗃️ SQL</span>
+          <span>🔧 Git & GitHub</span>
+        </div>
+
+        <div class="about-links">
+          <a href="#projects" class="btn-primary" id="aboutProjectsBtn">
+            <i class="fas fa-folder-open"></i> See Projects
+          </a>
+          <a href="#" class="btn-ghost" download id="aboutResumeBtn">↓ Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════ EDUCATION ══════════════════ -->
+  <section id="education">
+    <p class="stag"><i class="fas fa-graduation-cap"></i> Academic Journey</p>
+    <h2 class="sh">My <em>Education</em></h2>
+
+    <div class="edu-list">
+      <!-- B.Tech -->
+      <div class="edu-item reveal">
+        <div class="edu-year">2022 – 2026</div>
+        <div class="edu-main">
+          <div class="edu-name">Bachelor of Technology</div>
+          <div class="edu-dept">Computer Science &amp; Engineering</div>
+          <div class="edu-inst">
+            <i class="fas fa-university"></i>
+            School of Management Sciences, Lucknow &bull; AKTU
+          </div>
+        </div>
+        <div class="edu-right">
+          <span class="edu-badge">CGPA 7.5+</span>
+          <div class="edu-icon"><i class="fas fa-laptop-code"></i></div>
+        </div>
+      </div>
+
+      <!-- Intermediate -->
+      <div class="edu-item reveal">
+        <div class="edu-year">2020 – 2022</div>
+        <div class="edu-main">
+          <div class="edu-name">Intermediate (12th)</div>
+          <div class="edu-dept">Science — Physics, Chemistry, Maths, CS</div>
+          <div class="edu-inst">
+            <i class="fas fa-school"></i>
+            UP Board of Secondary Education
+          </div>
+        </div>
+        <div class="edu-right">
+          <span class="edu-badge">75%+</span>
+          <div class="edu-icon"><i class="fas fa-atom"></i></div>
+        </div>
+      </div>
+
+      <!-- High School -->
+      <div class="edu-item reveal">
+        <div class="edu-year">2018 – 2020</div>
+        <div class="edu-main">
+          <div class="edu-name">High School (10th)</div>
+          <div class="edu-dept">Secondary Education</div>
+          <div class="edu-inst">
+            <i class="fas fa-book-open"></i>
+            UP Board of Secondary Education
+          </div>
+        </div>
+        <div class="edu-right">
+          <span class="edu-badge">80%+</span>
+          <div class="edu-icon"><i class="fas fa-book"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════ SKILLS ══════════════════ -->
+  <section id="skills">
+    <p class="stag"><i class="fas fa-code"></i> Technical Skills</p>
+    <h2 class="sh">What I <em>Work With</em></h2>
+
+    <div class="skills-wrap">
+      <!-- Frontend -->
+      <div class="sg reveal">
+        <div class="sg-title">Frontend</div>
+        <ul class="sg-list">
+          <li>
+            <span class="sl-name"><i class="fab fa-html5" style="color:#e34c26"></i> HTML5</span>
+          </li>
+          <li>
+            <span class="sl-name"><i class="fab fa-css3-alt" style="color:#264de4"></i> CSS3</span>
+          </li>
+          <li>
+            <span class="sl-name"><i class="fab fa-js-square" style="color:#f7df1e"></i> JavaScript</span>
+          </li>
+          <li>
+            <span class="sl-name"><i class="fas fa-mobile-alt" style="color:#02569b"></i> Flutter</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Backend & DB -->
+      <div class="sg reveal">
+        <div class="sg-title">Backend & Data</div>
+        <ul class="sg-list">
+          <li>
+            <span class="sl-name"><i class="fab fa-python" style="color:#3776ab"></i> Python</span>
+          </li>
+          <li>
+            <span class="sl-name"><i class="fab fa-java" style="color:#b07219"></i> Java</span>
+          </li>
+          <li>
+            <span class="sl-name"><i class="fas fa-database" style="color:#00758f"></i> SQL</span>
+          </li>
+          <li>
+            <span class="sl-name"><i class="fas fa-server" style="color:#6ee7b7"></i> REST APIs</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- AI / DevOps -->
+      <div class="sg reveal">
+        <div class="sg-title">AI & DevOps</div>
+        <ul class="sg-list">
+          <li>
+            <span class="sl-name"><i class="fas fa-brain" style="color:#a78bfa"></i> Machine Learning</span>
+          </li>
+          <li>
+            <span class="sl-name"><i class="fas fa-robot" style="color:#f472b6"></i> Generative AI</span>
+          </li>
+          <li>
+            <span class="sl-name"><i class="fab fa-git-alt" style="color:#f05032"></i> Git</span>
+          </li>
+          <li>
+            <span class="sl-name"><i class="fab fa-github" style="color:#a0a0c0"></i> GitHub</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════ PROJECTS ══════════════════ -->
+  <section id="projects">
+    <p class="stag"><i class="fas fa-folder-open"></i> My Work</p>
+    <h2 class="sh">Featured <em>Projects</em></h2>
+
+    <!-- Filter -->
+    <div class="proj-filter" role="group" aria-label="Filter projects">
+      <button class="pf-btn active" data-filter="all" id="pfAll">All</button>
+      <button class="pf-btn" data-filter="web" id="pfWeb">Web</button>
+      <button class="pf-btn" data-filter="ai" id="pfAI">AI / ML</button>
+      <button class="pf-btn" data-filter="mobile" id="pfMobile">Mobile</button>
+    </div>
+
+    <div class="proj-list" id="projList">
+
+      <!-- Portfolio Website -->
+      <div class="proj-item reveal" data-cat="web">
+        <div class="proj-num">01</div>
+        <div class="proj-body">
+          <div class="proj-name">Portfolio Website</div>
+          <div class="proj-desc">
+            Modern, fully responsive personal portfolio with glassmorphism design,
+            smooth animations, and dark/light mode. Built with pure HTML, CSS & JS.
+          </div>
+        </div>
+        <div class="proj-tags">
+          <span class="ptag">HTML5</span>
+          <span class="ptag">CSS3</span>
+          <span class="ptag">JavaScript</span>
+        </div>
+        <div class="proj-actions">
+          <a href="#" class="proj-link" aria-label="Live demo" id="proj1Demo" title="Live Demo">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener" class="proj-link" aria-label="GitHub" id="proj1Github" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Women Safety App -->
+      <div class="proj-item reveal" data-cat="mobile">
+        <div class="proj-num">02</div>
+        <div class="proj-body">
+          <div class="proj-name">Women Safety App</div>
+          <div class="proj-desc">
+            Flutter mobile app with one-tap SOS alerts, real-time GPS location sharing,
+            and emergency contact notification system powered by Firebase.
+          </div>
+        </div>
+        <div class="proj-tags">
+          <span class="ptag">Flutter</span>
+          <span class="ptag">Dart</span>
+          <span class="ptag">Firebase</span>
+          <span class="ptag">GPS API</span>
+        </div>
+        <div class="proj-actions">
+          <a href="#" class="proj-link" aria-label="Live demo" id="proj2Demo" title="Live Demo">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener" class="proj-link" aria-label="GitHub" id="proj2Github" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- AI Chatbot -->
+      <div class="proj-item reveal" data-cat="ai">
+        <div class="proj-num">03</div>
+        <div class="proj-body">
+          <div class="proj-name">AI Chatbot</div>
+          <div class="proj-desc">
+            Conversational AI chatbot powered by Generative AI and NLP.
+            Delivers context-aware, human-like responses with FastAPI backend.
+          </div>
+        </div>
+        <div class="proj-tags">
+          <span class="ptag">Python</span>
+          <span class="ptag">GenAI</span>
+          <span class="ptag">NLP</span>
+          <span class="ptag">FastAPI</span>
+        </div>
+        <div class="proj-actions">
+          <a href="#" class="proj-link" aria-label="Live demo" id="proj3Demo" title="Live Demo">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener" class="proj-link" aria-label="GitHub" id="proj3Github" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Student Management System -->
+      <div class="proj-item reveal" data-cat="web">
+        <div class="proj-num">04</div>
+        <div class="proj-body">
+          <div class="proj-name">Student Management System</div>
+          <div class="proj-desc">
+            Full-featured web platform with CRUD operations, attendance tracking,
+            grade management, and a clean dashboard interface.
+          </div>
+        </div>
+        <div class="proj-tags">
+          <span class="ptag">Python</span>
+          <span class="ptag">SQL</span>
+          <span class="ptag">JavaScript</span>
+          <span class="ptag">HTML/CSS</span>
+        </div>
+        <div class="proj-actions">
+          <a href="#" class="proj-link" aria-label="Live demo" id="proj4Demo" title="Live Demo">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener" class="proj-link" aria-label="GitHub" id="proj4Github" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════ CERTIFICATIONS ══════════════════ -->
+  <section id="certifications">
+    <p class="stag"><i class="fas fa-certificate"></i> Achievements</p>
+    <h2 class="sh">My <em>Certifications</em></h2>
+
+    <div class="cert-list">
+
+      <div class="cert-item reveal">
+        <div class="cert-icon" style="background: linear-gradient(135deg,#667eea,#764ba2);">🐍</div>
+        <div class="cert-body">
+          <div class="cert-name">Python Programming</div>
+          <div class="cert-org">Coursera / NPTEL</div>
+        </div>
+        <div class="cert-right">
+          <span class="cert-year">2023</span>
+          <a href="#" class="cert-btn" id="cert1Link"><i class="fas fa-external-link-alt"></i> View</a>
+        </div>
+      </div>
+
+      <div class="cert-item reveal">
+        <div class="cert-icon" style="background: linear-gradient(135deg,#4facfe,#00f2fe);">🧠</div>
+        <div class="cert-body">
+          <div class="cert-name">Machine Learning Fundamentals</div>
+          <div class="cert-org">Google / Coursera</div>
+        </div>
+        <div class="cert-right">
+          <span class="cert-year">2023</span>
+          <a href="#" class="cert-btn" id="cert2Link"><i class="fas fa-external-link-alt"></i> View</a>
+        </div>
+      </div>
+
+      <div class="cert-item reveal">
+        <div class="cert-icon" style="background: linear-gradient(135deg,#43e97b,#38f9d7);">💻</div>
+        <div class="cert-body">
+          <div class="cert-name">Web Development Bootcamp</div>
+          <div class="cert-org">Udemy</div>
+        </div>
+        <div class="cert-right">
+          <span class="cert-year">2022</span>
+          <a href="#" class="cert-btn" id="cert3Link"><i class="fas fa-external-link-alt"></i> View</a>
+        </div>
+      </div>
+
+      <div class="cert-item reveal">
+        <div class="cert-icon" style="background: linear-gradient(135deg,#f093fb,#f5576c);">✨</div>
+        <div class="cert-body">
+          <div class="cert-name">Generative AI Essentials</div>
+          <div class="cert-org">Google Cloud / DeepLearning.AI</div>
+        </div>
+        <div class="cert-right">
+          <span class="cert-year">2024</span>
+          <a href="#" class="cert-btn" id="cert4Link"><i class="fas fa-external-link-alt"></i> View</a>
+        </div>
+      </div>
+
+      <div class="cert-item reveal">
+        <div class="cert-icon" style="background: linear-gradient(135deg,#4facfe,#764ba2);">📱</div>
+        <div class="cert-body">
+          <div class="cert-name">Flutter App Development</div>
+          <div class="cert-org">Udemy / Google</div>
+        </div>
+        <div class="cert-right">
+          <span class="cert-year">2024</span>
+          <a href="#" class="cert-btn" id="cert5Link"><i class="fas fa-external-link-alt"></i> View</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════ CONTACT ══════════════════ -->
+  <section id="contact">
+    <p class="stag"><i class="fas fa-paper-plane"></i> Get In Touch</p>
+    <h2 class="sh">Let's <em>Connect</em></h2>
+
+    <div class="contact-grid">
+      <!-- Left: Info -->
+      <div class="contact-info">
+        <p class="contact-lead">
+          Have a project in mind, want to collaborate, or just say hello?
+          My inbox is always open — I'll reply within 24 hours.
+        </p>
+
+                <div class="contact-items">
+          <div class="ci-item">
+            <div class="ci-icon" style="background:linear-gradient(135deg,#6366f1,#d946ef)">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+              <div class="ci-label">Email</div>
+              <a href="mailto:arun.yadav@example.com" class="ci-val">arun.yadav@example.com</a>
+            </div>
+          </div>
+        </div>
+        </div>
+
+        <div class="contact-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener" id="ctGithub">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" id="ctLinkedin">
+            <i class="fab fa-linkedin-in"></i> LinkedIn
+          </a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener" id="ctInstagram">
+            <i class="fab fa-instagram"></i> Instagram
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="cf-row">
+          <div class="cf-group">
+            <label for="cfName">Your Name</label>
+            <div class="cf-input-wrap">
+              <i class="fas fa-user"></i>
+              <input type="text" id="cfName" name="name" placeholder="Arun Kumar Yadav" required />
+            </div>
+            <span class="cf-error" id="cfNameErr"></span>
+          </div>
+          <div class="cf-group">
+            <label for="cfEmail">Email Address</label>
+            <div class="cf-input-wrap">
+              <i class="fas fa-envelope"></i>
+              <input type="email" id="cfEmail" name="email" placeholder="you@example.com" required />
+            </div>
+            <span class="cf-error" id="cfEmailErr"></span>
+          </div>
+        </div>
+
+        <div class="cf-group">
+          <label for="cfSubject">Subject</label>
+          <div class="cf-input-wrap">
+            <i class="fas fa-tag"></i>
+            <input type="text" id="cfSubject" name="subject" placeholder="Project Collaboration?" required />
+          </div>
+          <span class="cf-error" id="cfSubjectErr"></span>
+        </div>
+
+        <div class="cf-group">
+          <label for="cfMsg">Message</label>
+          <div class="cf-input-wrap">
+            <i class="fas fa-comment"></i>
+            <textarea id="cfMsg" name="message" placeholder="Tell me about your idea or project..." rows="5" required></textarea>
+          </div>
+          <span class="cf-error" id="cfMsgErr"></span>
+        </div>
+
+        <button type="submit" class="btn-primary cf-submit" id="cfSendBtn">
+          <i class="fas fa-paper-plane"></i> Send Message
+          <span class="cf-loader" id="cfLoader"></span>
+        </button>
+
+        <div class="cf-success" id="cfSuccess">
+          <i class="fas fa-check-circle"></i> Message sent! I'll get back to you within 24 hours.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="ft-brand">
+          <div class="ft-logo">Arun Kumar<span>Yadav</span></div>
+          <p>Building intelligent, scalable, beautiful software. One commit at a time.</p>
+        </div>
+
+        <div class="ft-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-social-col">
+          <h4>Connect</h4>
+          <div class="ft-socials">
+            <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" id="ftGithub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" id="ftLinkedin"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" id="ftInstagram"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:arun.yadav@example.com" aria-label="Email" id="ftEmail"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="ft-copy">© <span id="ftYear"></span> Arun Kumar Yadav. All rights reserved.</p>
+        <p class="ft-love">Made with <span class="heart">❤️</span> by <strong>Arun Kumar Yadav</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
